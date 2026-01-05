@@ -73,6 +73,12 @@ A API oferece os seguintes endpoints:
 
 ![Terminal](IMAGEM/12.png)
 
+## Tratamento de Erros
+
+- Terminal
+
+![Terminal](IMAGEM/16.png)
+
 ## Banco de Dados
 
 - Tabela clientes
